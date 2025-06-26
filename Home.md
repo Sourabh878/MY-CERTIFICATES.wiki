@@ -54,7 +54,7 @@
   </tr>
 <tr>
     <td align="center">
-      <b>🐍 Python for Data Science</b><br>
+      <b> Webinar Microwave Technology</b><br>
       <img src="https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/Microwave%20Theory%20and%20Technology.jpeg" width="300">
     </td>
  
