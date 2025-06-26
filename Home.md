@@ -52,4 +52,11 @@
     </td>
 
   </tr>
+<tr>
+    <td align="center">
+      <b>🐍 Python for Data Science</b><br>
+      <img src="https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/Python%20for%20data%20Science-img.png?raw=true" width="300">
+    </td>
+ 
+  </tr>
 </table>
