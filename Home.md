@@ -16,7 +16,7 @@
 ![Kidney Stone Paper](https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/Kidney%20Stone%20Size%20Estimation%20Using%20vgg16-img.png)
 
 ### 📸 6. Tech Fest Participation Certificate
-![Tech Fest](https://github.com/Sourabh878/YourRepoName/blob/main/achievement6.jpg?raw=true)
+![Tech Fest](https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/Continuous%20Integration%20and%20Delivery-img.png)
 
 ### 📸 7. ML Workshop Participation Certificate
 ![ML Workshop](https://github.com/Sourabh878/YourRepoName/blob/main/achievement7.jpg?raw=true)
