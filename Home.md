@@ -55,7 +55,7 @@
 <tr>
     <td align="center">
       <b>🐍 Python for Data Science</b><br>
-      <img src="https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/Python%20for%20data%20Science-img.png?raw=true" width="300">
+      <img src="https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/Microwave%20Theory%20and%20Technology.jpeg" width="300">
     </td>
  
   </tr>
