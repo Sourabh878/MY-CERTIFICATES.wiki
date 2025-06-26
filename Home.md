@@ -4,7 +4,7 @@
 ![Volleyball Runner-Up](https://github.com/Sourabh878/YourRepoName/blob/main/achievement1.jpg?raw=true)
 
 ### 📸 2. 2nd Prize – Engineering Exploration (2023–24)
-![Engineering Exploration](https://github.com/Sourabh878/YourRepoName/blob/main/achievement2.jpg?raw=true)
+![Engineering Exploration](https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/Enginnering%20Exploration%202023-24.jpeg)
 
 ### 📸 3. 2nd Prize – Social Innovation (2023–24)
 ![Social Innovation](https://github.com/Sourabh878/YourRepoName/blob/main/achievement3.jpg?raw=true)
