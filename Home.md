@@ -57,6 +57,11 @@
       <b> Webinar Microwave Technology</b><br>
       <img src="https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/Microwave%20Theory%20and%20Technology.jpeg" width="300">
     </td>
+<td align="center">
+      <b>Junifer Open Learning Certification</b><br>
+      <img src="https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/junos-open-learning.png" width="300">
+    </td>
  
   </tr>
 </table>
+
