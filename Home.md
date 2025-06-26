@@ -47,4 +47,10 @@
       <img src="https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/Python%20for%20data%20Science-img.png?raw=true" width="300">
     </td>
   </tr>
+<tr>
+    <td align="center" colspan="2">
+      <b>Participated In HACK TO FUTURE HACKATHON</b><br>
+      <img src="https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/Python%20for%20data%20Science-img.png?raw=true" width="300">
+    </td>
+  </tr>
 </table>
