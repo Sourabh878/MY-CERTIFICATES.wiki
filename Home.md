@@ -13,7 +13,7 @@
 ![Web Proxy IEEE](https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/Web_Proxy_server.png)
 
 ### 📸 5. Paper Published – Kidney Stone Estimation using VGG16
-![Kidney Stone Paper](https://github.com/Sourabh878/YourRepoName/blob/main/achievement5.jpg?raw=true)
+![Kidney Stone Paper](https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/Kidney%20Stone%20Size%20Estimation%20Using%20vgg16-img.png)
 
 ### 📸 6. Tech Fest Participation Certificate
 ![Tech Fest](https://github.com/Sourabh878/YourRepoName/blob/main/achievement6.jpg?raw=true)
