@@ -7,7 +7,7 @@
 ![Engineering Exploration](https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/Enginnering%20Exploration%202023-24.jpeg)
 
 ### 📸 3. 2nd Prize – Social Innovation (2023–24)
-![Social Innovation](https://github.com/Sourabh878/YourRepoName/blob/main/achievement3.jpg?raw=true)
+![Social Innovation](https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/SOCIAL%20INNOVATION%202023-24.jpeg)
 
 ### 📸 4. Paper Published – Web Proxy Server (IEEE Conference, Pune)
 ![Web Proxy IEEE](https://github.com/Sourabh878/YourRepoName/blob/main/achievement4.jpg?raw=true)
