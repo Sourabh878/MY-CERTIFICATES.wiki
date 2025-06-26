@@ -10,7 +10,7 @@
 ![Social Innovation](https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/SOCIAL%20INNOVATION%202023-24.jpeg)
 
 ### 📸 4. Paper Published – Web Proxy Server (IEEE Conference, Pune)
-![Web Proxy IEEE](https://github.com/Sourabh878/YourRepoName/blob/main/achievement4.jpg?raw=true)
+![Web Proxy IEEE](https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/Web_Proxy_server.png)
 
 ### 📸 5. Paper Published – Kidney Stone Estimation using VGG16
 ![Kidney Stone Paper](https://github.com/Sourabh878/YourRepoName/blob/main/achievement5.jpg?raw=true)
