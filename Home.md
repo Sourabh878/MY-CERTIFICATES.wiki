@@ -66,7 +66,7 @@
 <tr>
     <td align="center">
       <b>JNNCA Juniper Certification Course</b><br>
-      <img src="https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/Microwave%20Theory%20and%20Technology.jpeg" width="300">
+      <img src="https://github.com/Sourabh878/MY-CERTIFICATES/blob/main/79162e36-eab7-4416-9b5c-bf76ebe0c837.jpg" width="300">
     </td>
 
   </tr>
